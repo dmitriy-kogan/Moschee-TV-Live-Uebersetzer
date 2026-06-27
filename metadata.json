@@ -1,0 +1,1 @@
+{"name":"Moschee TV Live-Übersetzer","description":"Eine hochauflösende Web-UI für Moschee-Bildschirme zur Live-Übersetzung von Predigten ins Deutsche sowie Anzeige von Gebetszeiten und Uhrzeit.","requestFramePermissions":["microphone"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
